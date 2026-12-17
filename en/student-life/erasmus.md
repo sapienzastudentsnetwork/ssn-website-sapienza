@@ -19,7 +19,7 @@ Before applying, carefully check:
 - the language requirements for the chosen destination;
 - the deadlines and documents specified in the call.
 
-For information about destinations and agreements available in your academic area, also check the [I3S Faculty Erasmus page](https://i3s.web.uniroma1.it/en/erasmus-program).
+For information about destinations, available agreements, and any FAQs specific to your academic area, also check your Faculty's Erasmus pages.
 
 ## Choosing a destination and comparing courses
 

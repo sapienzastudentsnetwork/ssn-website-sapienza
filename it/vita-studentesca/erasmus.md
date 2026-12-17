@@ -19,7 +19,7 @@ Prima di candidarti, verifica con attenzione:
 - i requisiti linguistici richiesti per la destinazione;
 - le scadenze e i documenti previsti dal bando.
 
-Per informazioni sulle destinazioni e sugli accordi disponibili per la tua area didattica, consulta anche la [pagina Erasmus della Facoltà I3S](https://i3s.web.uniroma1.it/it/programma-erasmus-it).
+Per informazioni sulle destinazioni, sugli accordi disponibili e sulle eventuali FAQ specifiche per la tua area didattica, consulta anche le pagine Erasmus della tua Facoltà.
 
 ## Scegliere la destinazione e confrontare gli esami
 
