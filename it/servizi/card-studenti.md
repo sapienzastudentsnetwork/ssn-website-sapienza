@@ -24,5 +24,5 @@ Per attivare la Card è necessario:
     * Vai su **Profilo > Foto** e carica una **foto formato tessera** conforme ai requisiti (sfondo chiaro, viso frontale, no occhiali da sole o pose artistiche).
 
 2. **Effettuare il riconoscimento dell’identità**
-    * Può avvenire **in presenza** presso la **Segreteria Amministrativa** della tua Facoltà, oppure **da remoto via videochiamata** (es. Skype), seguendo le modalità indicate dalla tua Segreteria.
+    * Può avvenire **in presenza** presso la **Segreteria Amministrativa** della tua Facoltà, oppure **da remoto via videochiamata** (es. Teams), seguendo le modalità indicate dalla tua Segreteria.
     * Consulta la [pagina della tua Segreteria](https://www.uniroma1.it/it/pagina/card-studenti#elenco-delle-segreterie) per orari e contatti aggiornati.
